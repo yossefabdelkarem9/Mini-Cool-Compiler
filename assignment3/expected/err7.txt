@@ -1,0 +1,29 @@
+VAR total
+  NUM 0
+VAR i
+FOR
+  INIT
+    ASSIGN i
+      NUM 1
+  COND
+    OP <=
+      ID i
+      NUM 3
+  STEP
+    ASSIGN i
+      OP +
+        ID i
+        NUM 1
+  BODY
+    VAR sq
+      OP *
+        ID i
+        ID i
+    ASSIGN total
+      OP +
+        ID total
+        ID sq
+PRINT
+  ID total
+---
+#4 runtime error: already declared sq

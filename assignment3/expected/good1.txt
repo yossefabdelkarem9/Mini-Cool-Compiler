@@ -1,0 +1,39 @@
+VAR total
+  OP +
+    NUM 3
+    OP *
+      NUM 4
+      NUM 2
+VAR i
+FOR
+  INIT
+    ASSIGN i
+      NUM 0
+  COND
+    OP <
+      ID i
+      NUM 3
+  STEP
+    ASSIGN i
+      OP +
+        ID i
+        NUM 1
+  BODY
+    ASSIGN total
+      OP -
+        ID total
+        ID i
+IF
+  COND
+    OP >
+      ID total
+      NUM 10
+  THEN
+    PRINT
+      STR "big"
+  ELSE
+    PRINT
+      NEG
+        ID total
+---
+-8

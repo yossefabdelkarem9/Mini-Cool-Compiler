@@ -1,0 +1,4 @@
+ASSIGN y
+  NUM 5
+---
+#1 runtime error: undeclared variable y

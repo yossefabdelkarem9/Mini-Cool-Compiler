@@ -1,0 +1,16 @@
+#1 ERROR "#"
+#1 syntax error
+ASSIGN x
+#3 syntax error
+ASSIGN x
+#5 syntax error
+ASSIGN x
+#7 syntax error
+ASSIGN x
+#9 syntax error
+ASSIGN x
+#13 syntax error
+ASSIGN x
+PRINT
+#17 syntax error
+errors: 8

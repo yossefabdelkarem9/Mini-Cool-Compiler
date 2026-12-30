@@ -1,0 +1,94 @@
+#2 VAR
+#2 DEF
+#2 RETURN
+#2 IF
+#2 THEN
+#2 ELSE
+#2 FI
+#2 WHILE
+#2 LOOP
+#2 POOL
+#2 PRINT
+#2 NOT
+#2 TRUE
+#2 FALSE
+#3 VAR
+#3 DEF
+#3 RETURN
+#3 IF
+#3 THEN
+#3 ELSE
+#3 FI
+#3 WHILE
+#3 LOOP
+#3 POOL
+#3 PRINT
+#3 NOT
+#4 VAR
+#4 DEF
+#4 RETURN
+#4 IF
+#4 THEN
+#4 ELSE
+#4 FI
+#4 WHILE
+#4 LOOP
+#4 POOL
+#4 PRINT
+#4 NOT
+#5 TRUE
+#5 IDENT True
+#5 TRUE
+#5 FALSE
+#5 IDENT False
+#5 FALSE
+#8 IDENT iffy
+#8 IDENT variable
+#8 IDENT _x
+#8 IDENT x1
+#8 IDENT printer
+#11 INT 0
+#11 INT 42
+#11 FLOAT 3.14
+#11 FLOAT 10.0
+#11 INT 3
+#11 ERROR "."
+#11 ERROR "."
+#11 INT 5
+#14 '+'
+#14 '-'
+#14 '*'
+#14 '/'
+#14 '%'
+#14 '='
+#14 '=='
+#14 '!='
+#14 '<'
+#14 '<='
+#14 '>'
+#14 '>='
+#14 '('
+#14 ')'
+#14 '{'
+#14 '}'
+#14 ','
+#14 ';'
+#15 '<='
+#15 '='
+#15 ERROR "!"
+#16 IDENT a
+#16 '/'
+#16 IDENT b
+#22 ERROR "Unmatched */"
+#24 ERROR "#"
+#24 ERROR "@"
+#24 ERROR "$"
+#26 STRING "hello"
+#27 STRING "a\nb\tc\\d\"eqf"
+#29 STRING "first line \nsecond line"
+#30 ERROR "Unterminated string constant"
+#31 VAR
+#31 IDENT after
+#31 '='
+#31 INT 1
+#31 ';'

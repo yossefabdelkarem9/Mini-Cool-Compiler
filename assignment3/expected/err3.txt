@@ -1,0 +1,6 @@
+VAR x
+  NUM 1
+VAR x
+  NUM 2
+---
+#2 runtime error: already declared x

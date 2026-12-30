@@ -1,0 +1,5 @@
+#1 IDENT x
+#1 '='
+#1 INT 1
+#1 ';'
+#2 ERROR "EOF in string constant"

@@ -1,0 +1,7 @@
+PRINT
+  STR "before"
+PRINT
+  ID y
+---
+before
+#2 runtime error: undeclared variable y

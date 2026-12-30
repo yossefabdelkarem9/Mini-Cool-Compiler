@@ -1,0 +1,6 @@
+PRINT
+  OP -
+    STR "a"
+    NUM 1
+---
+#1 runtime error: bad operands for -

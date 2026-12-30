@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build",
+      "type": "process",
+      "command": "make",
+      "windows": { "command": "cmd", "args": ["/c", "build.bat"] },
+      "options": { "cwd": "${fileDirname}" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run current .cl file",
+      "type": "process",
+      "command": "sh",
+      "args": ["-c", "if [ -x scanner ]; then ./scanner '${fileBasename}'; else ./parser '${fileBasename}'; fi"],
+      "windows": {
+        "command": "cmd",
+        "args": ["/c", "if exist scanner.exe (scanner.exe ${fileBasename}) else (parser.exe ${fileBasename})"]
+      },
+      "options": { "cwd": "${fileDirname}" },
+      "dependsOn": "Build",
+      "group": { "kind": "test", "isDefault": true },
+      "problemMatcher": []
+    }
+  ]
+}
